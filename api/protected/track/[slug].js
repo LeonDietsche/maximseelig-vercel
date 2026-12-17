@@ -6,8 +6,10 @@ const ROOT = process.cwd()
 
 // Map URL slugs -> repo file paths (NOT in /public)
 const FILES = {
-  'cloud': 'protected/tracks/mp3/cloud.mp3',
+  'when-the-sun-sets': 'protected/tracks/mp3/when-the-sun-sets.mp3',
   // nicht freigegeben, liegen aber im Repo:
+  // 'cloud':                  'protected/tracks/mp3/cloud.mp3',
+  // 'when-will-it-be-enough': 'protected/tracks/mp3/when-will-it-be-enough.mp3',
   // 'game':                  'protected/tracks/mp3/game.mp3',
   // 'the-machinist':         'protected/tracks/mp3/the-machinist.mp3',
   // 'hello':                 'protected/tracks/mp3/hello.mp3',

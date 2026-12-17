@@ -3,7 +3,7 @@ import { initMaxim } from '../script'
 import '../index.css'
 
 const TRACKS = [
-  { title: 'CLOUD', file: '/api/protected/track/cloud' },
+  { title: 'WHEN THE SUN SETS', file: '/api/protected/track/when-the-sun-sets' },
 ]
 
 export default function Player() {
